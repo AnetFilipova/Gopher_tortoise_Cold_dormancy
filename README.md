@@ -3,14 +3,6 @@
 This repository contains data and code for exploring differences in: body size, growth rate, change in telomere lenght, and metabolic measures (mitochondrial DNA density, glucose, triglycerides and coenzyme A) between two treatments of head-started Gopher tortoises from Alabama, US. The two treatments are: **Constant-Warmth**, i.e. animals that were raised under standard Alabama constant greenhouse conditions for the whole study period of 11 months, and **Cold-Dormancy**, i.e. animals that experienced a period of simulated winter dormancy for ~2 months. We also tracked the animals for 2 consecutive summers in 2025 and 2026 and collected morphological data on the recaught animals so body size and growth rate data are included in the analyses as post-release monitoring. 
 Data, code and results can be found within the folder for each respective analysis.
 
-### Citation
-
-Please use the following DOI to cite this data and associated analyses.
-
-[![DOI](https://zenodo.org/badge/971060862.svg)](https://doi.org/10.5281/zenodo.15273407)
-
-
-
 
 ### Overview
 
